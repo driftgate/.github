@@ -11,6 +11,16 @@ DriftGate is the AI Operating Control Plane for enterprise systems where agent a
 - [sdk-php](https://github.com/driftgate/sdk-php): Standalone PHP SDK package.
 - [homebrew-tap](https://github.com/driftgate/homebrew-tap): Homebrew formulas for CLI installation and distribution.
 
+## SDK Language Links
+
+- [TypeScript SDK](https://github.com/driftgate/driftgate-sdk/tree/main/typescript)
+- [Python SDK](https://github.com/driftgate/driftgate-sdk/tree/main/python)
+- [Ruby SDK](https://github.com/driftgate/driftgate-sdk/tree/main/ruby)
+- [Java SDK](https://github.com/driftgate/driftgate-sdk/tree/main/java)
+- [C# SDK](https://github.com/driftgate/driftgate-sdk/tree/main/csharp)
+- [Go SDK](https://github.com/driftgate/sdk-go)
+- [PHP SDK](https://github.com/driftgate/sdk-php)
+
 ## Enterprise Focus
 
 - Runtime governance before downstream mutation.
